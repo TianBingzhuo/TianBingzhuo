@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 188" width="960" height="188" role="img" aria-labelledby="title desc">
+<title id="title">One full CCD frame and one reusable LCD row</title>
+<desc id="desc">The instrument has received 1,000 of 3,648 bytes. The display uses 16 bytes per row to draw a pixel cat.</desc>
+<defs>
+  <pattern id="grid" width="10" height="10" patternUnits="userSpaceOnUse"><rect width="8" height="8" rx="1.1" fill="#c7d5f3"/></pattern>
+  <pattern id="active" width="10" height="10" patternUnits="userSpaceOnUse"><rect width="8" height="8" rx="1.1" fill="#204eb6"/></pattern>
+</defs>
+<rect width="471" height="188" rx="12" fill="#edf2ff"/>
+<rect x="481" width="479" height="188" rx="12" fill="#e1f6ee"/>
+<g font-family="Consolas,monospace" font-weight="bold" font-size="19">
+  <text x="46" y="33" fill="#153580">CCD · 1,000 / 3,648 B</text>
+  <text x="527" y="33" fill="#005243">LCD · 16 B / row</text>
+</g>
+<g transform="translate(46 49)">
+  <rect width="380" height="120" fill="url(#grid)"/>
+  <path d="M0 0h380v30H110v10H0Z" fill="url(#active)"/>
+</g>
+<g fill="#005243">
+  <path transform="translate(656 50) scale(6.7)" d="M0 0h2v1h-2zM15 0h2v1h-2zM0 1h3v1h-3zM14 1h3v1h-3zM0 2h4v1h-4zM13 2h4v1h-4zM0 3h5v1h-5zM7 3h3v1h-3zM12 3h5v1h-5zM0 4h17v1h-17zM0 5h17v1h-17zM0 6h4v1h-4zM6 6h5v1h-5zM13 6h4v1h-4zM0 7h4v1h-4zM6 7h5v1h-5zM13 7h4v1h-4zM0 8h8v1h-8zM9 8h8v1h-8zM1 9h15v1h-15zM2 10h13v1h-13zM18 10h2v1h-2zM3 11h11v1h-11zM18 11h2v1h-2zM3 12h12v1h-12zM18 12h2v1h-2zM3 13h13v1h-13zM17 13h3v1h-3zM3 14h15v1h-15zM3 15h5v1h-5zM12 15h4v1h-4z"/>
+  <path d="M556 91h25m-12-12v24m49 12h12m-6-6v12m190-29h21m-11-11v22m31-40h13m-7-7v14" stroke="#16826e" stroke-width="4"/>
+  <rect x="528" y="162" width="384" height="4" rx="2"/>
+</g>
+</svg>

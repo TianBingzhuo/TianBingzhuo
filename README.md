@@ -1,71 +1,63 @@
-# Tian Bingzhuo / 田秉卓
+# 田秉卓 · Bingzhuo Tian
 
-Hi, I'm Bingzhuo, an applied physics undergraduate at Hebei University of Technology. I like projects where software has to answer to real hardware: motors, sensors, optical instruments, embedded boards, and the timing problems that appear when all of them have to work together.
+[English](#english) · [Academic CV](cv/Bingzhuo_TIAN_English_Academic_CV.pdf) · [Short CV](cv/Bingzhuo_TIAN_English_Email_CV.pdf)
 
-My recent work spans embedded control, experimental instrumentation, PCB design, and open-source community building. I am learning about operating systems through OpenCamp and rCore/ArceOS, with an interest in turning engineering observations into reproducible measurements of communication, scheduling, and system behavior. Work in progress stays labeled as work in progress; I add results here after they are complete and reviewable.
+我在河北工业大学读应用物理。喜欢画板子、调小车，也喜欢盯着一条刚画出来的曲线，琢磨它到底是怎么来的。
 
-## Selected Work
+## 什么时候值得等一整帧？
 
-| Repository | Project | My contribution |
-|---|---|---|
-| [engineering-innovation-robot-control](https://github.com/TianBingzhuo/engineering-innovation-robot-control) | Raspberry Pi 5 intelligent rescue robot | Wrote the non-vision control software: main task flow, GPIO/I2C/serial interfaces, actuator logic, mode switching, and system integration. Mechanical structure and vision were completed by teammates. |
-| [smart-car-embedded-vision-system](https://github.com/TianBingzhuo/smart-car-embedded-vision-system) | 19th National Undergraduate Smart Car Competition, Vision Group | Designed and soldered the mainboard and motor-driver PCBs using Seekfree reference schematics, and supported board bring-up. Main firmware, vision, and mechanical work were completed by teammates. |
-| [youngs-modulus-instrument-system](https://github.com/TianBingzhuo/youngs-modulus-instrument-system) | Optical Young's modulus experiment instrument | Designed the offline instrument-software workflow and C# / WinUI 3 prototype, with substantial AI assistance during implementation, and contributed to the measurement principle. Mechanical structure, online learning software, and data work were shared across the team. |
-| [lumi-buddy-8051](https://github.com/TianBingzhuo/lumi-buddy-8051) | LCD12864 course project on an 8051 | Extended the course assignment into a scanline-rendered pixel status display with DS1302 clock support and a reserved DS18B20 path. |
-| [alltuu-downloader](https://github.com/TianBingzhuo/alltuu-downloader) | Resumable Alltuu album downloader | Built a Selenium + aiohttp workflow for authorized album downloads, with bounded concurrency, deterministic filenames, retries, resume support, and failure reports. |
-| [fictional-palm-tree](https://github.com/project-LETTER-Endpoint-Solutions/fictional-palm-tree) | Postcard digital-arrival prototype, BoHack 2026 | Defined the product and planned a five-repository architecture and OCR/AI workflow. Prototyped Python/OpenCV image correction with AI assistance, reviewed the teammate's backend code with AI assistance and recorded issues, organized sprint priorities, and prepared the pitch, demo plan, and Q&A during the 42-hour Intelligent Innovation Hackathon of World Intelligence Expo 2026. |
+[![左边是尚未收齐的一帧 CCD 数据，右边是只用一行缓冲画出的小猫](examples/frame.svg)](examples/frame-demo.html)
 
-## Technical Focus
+在[杨氏模量实验仪](https://github.com/TianBingzhuo/youngs-modulus-instrument-system)上，一帧 CCD 数据有 3,648 字节。要是串口先送来 1,000 字节呢？[维护版里有个小测试](https://github.com/TianBingzhuo/youngs-modulus-instrument-system/blob/main/tests/Maintenance.Tests/Program.cs#L18-L34)，先确认这时候取不到新帧，再补上剩下的 2,648 字节，检查每个字节的顺序。我参与了测量原理设计，负责线下实验的上位机流程和 C# / WinUI 3 原型设计，实现过程中有大量 AI 协作。
 
-- **Programming:** Python; AI-assisted C#/.NET; basic C/C++ and R; learning Rust.
-- **Project tools and hardware:** WinUI 3, Linux, Git, Raspberry Pi, 8051, GPIO, I2C, SPI, serial communication, OpenCV, NumPy, PCB design and soldering.
-- **Coursework and active learning:** operating-system fundamentals, rCore/ArceOS, ROS 2/DDS, real-time scheduling, and system observability.
-- **Research direction:** operating systems and robotics system software, especially communication latency, control-chain timing, failure observability, and reproducible experiments on physical systems.
+换到 [Lumi Buddy](https://github.com/TianBingzhuo/lumi-buddy-8051)，我想在一块 8051 的小屏上养个像素小伙伴。128 × 64 的单色画面，整屏存下来要 1,024 字节。我给它留了[一行的空间](https://github.com/TianBingzhuo/lumi-buddy-8051/blob/main/src/main.c#L219-L253)，16 字节。画好一行，送出去，再画下一行。
 
-## Community
+[下载单文件演示](https://raw.githubusercontent.com/TianBingzhuo/TianBingzhuo/main/examples/frame-demo.html) · [查看源码](examples/frame-demo.html)
+把 HTML 保存到电脑，用浏览器打开。左边试试「差 1 字节」，右边拖动滑块把小猫画出来。两边都用合成数据，不用接设备。
 
-- Founded the AI Innovation Club at Hebei University of Technology and continue to serve as President (2025–present), organizing campus learning around OpenCamp, rCore/ArceOS, Linux, and open-source systems.
-- Outstanding University Volunteer in the OpenCamp Open Source Training Program organized by Tsinghua University's OS Laboratory.
-- Selected for the first cohort of the Chance Foundation Open Source Evangelist Program and received the Rising Star recognition.
+## 两辆车，两份分工
 
-## CV
+- [智能车](https://github.com/TianBingzhuo/smart-car-embedded-vision-system) · 我参考逐飞的电路设计了主板和电机驱动板，负责焊接并参与板级调试。队友负责主程序、视觉和机械。后来我又把两块板和 Astra 画的 KiCad 候选版放在一起[做了对照](https://github.com/TianBingzhuo/smart-car-embedded-vision-system/blob/main/docs/pcb-review-2026-10.md)。候选版尚未制板实测。
+- [智能救援车](https://github.com/TianBingzhuo/engineering-innovation-robot-control) · 摄像头找到了球，接下来怎么把它收进去、运走、放下？我负责树莓派 5 上的非视觉控制逻辑和整车联调，接入了队友的视觉模块。机械结构由队友完成。**原程序的调试分支可能直接启动电机，请先看仓库顶部的运行警告。**
 
-- [English Academic CV](cv/Bingzhuo_TIAN_English_Academic_CV.pdf)
-- [English Concise CV](cv/Bingzhuo_TIAN_English_Email_CV.pdf)
+## 从一个进度条说起
+
+我用 AI 给自己做了一个[授权相册下载工具](https://github.com/TianBingzhuo/alltuu-downloader)，最初的代码全部由 AI 生成。后来 [csBenClarkson 在第一个 PR 里](https://github.com/TianBingzhuo/alltuu-downloader/pull/1) 指出了一个很具体的问题。比如下载完 9 张小图，只剩 1 张大图，文件数走到了 90%，数据量也到了吗？现在界面把两件事分开显示。也欢迎你带着问题和改动来。
+
+## 另外几个可以动手试的问题
+
+| 问题 | 从这里开始 |
+|---|---|
+| 12 MHz 的经典 8051，要计时 1 ms，初值怎么算？ | [TimerLab · Rust](https://github.com/TianBingzhuo/timerlab-8051) |
+| 液晶指向矢曲线在三个点都吻合，中间还能差多少？ | [两种解法与误差曲线 · Python](https://github.com/TianBingzhuo/freedericksz-profile-check) |
+| 一条记录明明改了，为什么另一个读者还看到旧值？ | [macOS 单次实验的五则观察 · 存档](https://github.com/TianBingzhuo/desktop-compatibility-notes) |
+| 如果只剩一张排得开的课表，应该怎么告诉学生？ | [University2K26 · 原型与选课示例](https://github.com/TianBingzhuo/Jiaowu2K26) |
+
+我发起了河北工业大学 AI 创新社，目前担任社长，也和大家一起通过 rCore 和 ArceOS 学习操作系统。要是你也折腾过这些东西，欢迎来聊聊。
 
 ---
 
-# 中文
+## English
 
-我是田秉卓，河北工业大学应用物理学本科在读。我喜欢处理那些必须落到真实硬件上的软件问题：电机、传感器、光学仪器、嵌入式板卡，以及它们协同工作时出现的通信、时序和联调问题。
+I'm Bingzhuo Tian, an applied physics student at Hebei University of Technology. I like designing boards, getting robots to move, and figuring out where a curve on a screen came from.
 
-我目前的经历主要分布在嵌入式控制、实验仪器、PCB 设计和开源社区建设。现在围绕 OpenCamp 和 rCore/ArceOS 学习操作系统，希望把工程现象转化为可复现的通信、调度与系统行为测量。尚未完成的工作会明确标注为进行中，形成可核验成果后再写入项目经历。
+**When do you need a whole frame?**
 
-## 代表项目
+On our [Young’s modulus instrument](https://github.com/TianBingzhuo/youngs-modulus-instrument-system), one CCD frame takes 3,648 bytes. What if a serial read returns only 1,000? [A test in the maintenance version](https://github.com/TianBingzhuo/youngs-modulus-instrument-system/blob/main/tests/Maintenance.Tests/Program.cs#L18-L34) checks that the buffer returns no frame yet. It then feeds in the remaining 2,648 bytes and checks every byte in order. I helped develop the measurement method and designed the desktop workflow and C# / WinUI 3 prototype, with substantial AI assistance during implementation.
 
-| 仓库 | 项目 | 我的贡献 |
-|---|---|---|
-| [engineering-innovation-robot-control](https://github.com/TianBingzhuo/engineering-innovation-robot-control) | 树莓派 5 智能救援机器人 | 负责编写除视觉识别外的控制软件，包括主任务流程、GPIO/I2C/串口接口、执行机构逻辑、模式切换与系统联调。机械结构和视觉由队友完成。 |
-| [smart-car-embedded-vision-system](https://github.com/TianBingzhuo/smart-car-embedded-vision-system) | 第十九届全国大学生智能汽车竞赛视觉组 | 参考逐飞公开原理图，负责主板与驱动板的 PCB 设计、焊接和板级联调支持。主程序、视觉与机械结构由队友完成。 |
-| [youngs-modulus-instrument-system](https://github.com/TianBingzhuo/youngs-modulus-instrument-system) | 杨氏模量光学测量实验仪 | 负责线下仪器软件流程与 C# / WinUI 3 原型设计，实现中有大量 AI 协作，并参与测量原理设计；机械结构、在线学习软件和数据工作由团队协作完成。 |
-| [lumi-buddy-8051](https://github.com/TianBingzhuo/lumi-buddy-8051) | 8051 液晶驱动课程项目 | 在课程要求基础上实现扫描线渲染的像素状态界面、DS1302 时钟和 DS18B20 预留接口。 |
-| [alltuu-downloader](https://github.com/TianBingzhuo/alltuu-downloader) | 喔图相册断点续传下载工具 | 使用 Selenium 与 aiohttp 实现授权相册下载，支持受控并发、确定性命名、重试、续传和失败报告。 |
-| [fictional-palm-tree](https://github.com/project-LETTER-Endpoint-Solutions/fictional-palm-tree) | BoHack 2026 明信片数字化到达原型 | 在世界智能产业博览会·智能创新黑客松的 42 小时冲刺中，负责产品定义、五仓架构与 OCR/AI 流程规划；借助 AI 完成 Python/OpenCV 图像矫正原型，借助 AI 审查队友后端代码并记录问题，安排冲刺优先级，准备路演、Demo 方案与 Q&A。 |
+For [Lumi Buddy](https://github.com/TianBingzhuo/lumi-buddy-8051), I wanted a little pixel companion on an 8051. A full 128 × 64 monochrome image takes 1,024 bytes. The [rendering code](https://github.com/TianBingzhuo/lumi-buddy-8051/blob/main/src/main.c#L219-L253) draws one row, sends it to the LCD, and reuses those 16 bytes for the next row.
 
-## 技术方向
+[Save the demo as HTML](https://raw.githubusercontent.com/TianBingzhuo/TianBingzhuo/main/examples/frame-demo.html) and open it locally. The left slider fills a simulated frame. The right one draws a cat line by line.
 
-- **编程：** Python；C#/.NET（AI 协作实现）；C/C++、R 基础接触；Rust 学习中。
-- **项目工具与硬件：** WinUI 3、Linux、Git、Raspberry Pi、8051、GPIO、I2C、SPI、串口通信、OpenCV、NumPy、PCB 设计与焊接。
-- **课程与在学内容：** 操作系统基础、rCore/ArceOS、ROS 2/DDS、实时调度与系统可观测性。
-- **研究兴趣：** 操作系统与机器人系统软件，尤其关注通信延迟、控制链时序、故障可观测性和真实硬件上的可复现实验。
+**Two robots, two roles**
 
-## 社区经历
+- [Smart car](https://github.com/TianBingzhuo/smart-car-embedded-vision-system) · I designed and soldered the mainboard and motor driver using Seekfree reference circuits and helped bring up both boards. My teammates handled the main firmware, vision, and mechanics. A [later review](https://github.com/TianBingzhuo/smart-car-embedded-vision-system/blob/main/docs/pcb-review-2026-10.md) compares our boards with an unbuilt KiCad design by Astra.
+- [Rescue robot](https://github.com/TianBingzhuo/engineering-innovation-robot-control) · Once the camera spots a ball, how do you collect, carry, and release it? I wrote the non-vision control logic on a Raspberry Pi 5 and integrated it with my teammates’ vision module and mechanical systems. **Read the startup warning before importing or running the code. The motors may start immediately.**
 
-- 创办河北工业大学 AI 创新社并继续担任社长（2025–至今），围绕 OpenCamp、rCore/ArceOS、Linux 与开源系统组织校园学习。
-- OpenCamp 开源训练营优秀高校志愿者，参与操作系统与开源基础软件学习组织。
-- 天工开物开源基金会第一期开源布道师计划成员，获“布道新星”。
+I founded our university’s AI Innovation Club and serve as its president. We explore operating systems together through rCore and ArceOS.
 
-## 简历
+**What does 90% complete mean?**
 
-- [英文学术简历](cv/Bingzhuo_TIAN_English_Academic_CV.pdf)
-- [英文精简简历](cv/Bingzhuo_TIAN_English_Email_CV.pdf)
+The original code for my [authorized album downloader](https://github.com/TianBingzhuo/alltuu-downloader) was entirely AI-generated. [csBenClarkson’s first pull request](https://github.com/TianBingzhuo/alltuu-downloader/pull/1) caught a mismatch between files counted and bytes displayed. Nine small photos and one large photo make a good test case. The tool now reports file progress and transferred bytes separately. Contributions are welcome.
+
+**More experiments** · [8051 timer calculations](https://github.com/TianBingzhuo/timerlab-8051) · [Liquid crystal profiles](https://github.com/TianBingzhuo/freedericksz-profile-check) · [macOS observations](https://github.com/TianBingzhuo/desktop-compatibility-notes) · [University2K26 course planning prototype](https://github.com/TianBingzhuo/Jiaowu2K26)
