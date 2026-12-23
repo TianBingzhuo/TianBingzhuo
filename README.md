@@ -35,6 +35,10 @@
 
 我发起了河北工业大学 AI 创新社，目前担任社长，也和大家一起通过 rCore 和 ArceOS 学习操作系统。要是你也折腾过这些东西，欢迎来聊聊。
 
+## 维护与贡献
+
+我会借助 AI 工具不定期整理这份主页，按需重构演示。个人时间有限，欢迎通过 Issue 或 PR 改进演示、修正说明或报告失效链接。我会尽量审阅，择优采纳。请勿提交简历改写或额外的个人信息。回复和发布没有固定时间，也无法保证每个 PR 都会合并。
+
 ---
 
 ## English
@@ -61,3 +65,7 @@ I founded our university’s AI Innovation Club and serve as its president. We e
 The original code for my [authorized album downloader](https://github.com/TianBingzhuo/alltuu-downloader) was entirely AI-generated. [csBenClarkson’s first pull request](https://github.com/TianBingzhuo/alltuu-downloader/pull/1) caught a mismatch between files counted and bytes displayed. Nine small photos and one large photo make a good test case. The tool now reports file progress and transferred bytes separately. Contributions are welcome.
 
 **More experiments** · [8051 timer calculations](https://github.com/TianBingzhuo/timerlab-8051) · [Liquid crystal profiles](https://github.com/TianBingzhuo/freedericksz-profile-check) · [macOS observations](https://github.com/TianBingzhuo/desktop-compatibility-notes) · [University2K26 course planning prototype](https://github.com/TianBingzhuo/Jiaowu2K26)
+
+## Maintenance and contributions
+
+I use AI tools to update this profile and occasionally refactor the demos. My time is limited, but I welcome issues and pull requests that improve the demos, correct errors or flag broken links. I review them as time allows. Please leave CV edits and personal details out of contributions. There is no fixed review or release schedule, and not every pull request can be merged.
