@@ -1,5 +1,9 @@
 # 田秉卓 · Bingzhuo Tian
 
+> **许可证变更 · MITNC-1.0**　从本版起，examples/ 中两个演示文件的自有实现与图示首次采用 MITNC-1.0。本次变更不含个人主页、简历、个人信息和外部项目。 [许可全文](examples/LICENSE) · [范围清单](LICENSE_SCOPE.md)
+>
+> **Licence change · MITNC-1.0**  This release introduces MITNC-1.0 for the maintainer’s code and graphics in the two listed examples. This change excludes profile text, CVs, personal information and linked projects. [Licence](examples/LICENSE) · [Scope](LICENSE_SCOPE.md)
+
 [English](#english) · [Academic CV](cv/Bingzhuo_TIAN_English_Academic_CV.pdf) · [Short CV](cv/Bingzhuo_TIAN_English_Email_CV.pdf)
 
 我在河北工业大学读应用物理。喜欢画板子、调小车，也喜欢盯着一条刚画出来的曲线，琢磨它到底是怎么来的。
